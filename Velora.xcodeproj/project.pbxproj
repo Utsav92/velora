@@ -1,0 +1,147 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		AA0000000000000000000001 /* Velora.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Velora.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000002 /* App */ = {isa = PBXFileSystemSynchronizedRootGroup; path = App; sourceTree = "<group>"; };
+		AA0000000000000000000003 = {isa = PBXGroup; children = (AA0000000000000000000002, BB0000000000000000000002, AA0000000000000000000004); sourceTree = "<group>"; };
+		AA0000000000000000000004 /* Products */ = {isa = PBXGroup; children = (AA0000000000000000000001, BB0000000000000000000001); name = Products; sourceTree = "<group>"; };
+		AA0000000000000000000005 /* VeloraUI in Frameworks */ = {isa = PBXBuildFile; productRef = AA0000000000000000000006; };
+		AA0000000000000000000006 /* VeloraUI */ = {isa = XCSwiftPackageProductDependency; productName = VeloraUI; };
+		AA0000000000000000000007 = {isa = XCLocalSwiftPackageReference; relativePath = VeloraKit; };
+		AA0000000000000000000008 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		AA0000000000000000000009 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (AA0000000000000000000005); runOnlyForDeploymentPostprocessing = 0; };
+		AA000000000000000000000A /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		AA000000000000000000000B /* Velora */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000000000000000000000C;
+			buildPhases = (AA0000000000000000000008, AA0000000000000000000009, AA000000000000000000000A);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (AA0000000000000000000002);
+			name = Velora;
+			packageProductDependencies = (AA0000000000000000000006);
+			productName = Velora;
+			productReference = AA0000000000000000000001;
+			productType = "com.apple.product-type.application";
+		};
+		AA000000000000000000000C = {isa = XCConfigurationList; buildConfigurations = (AA000000000000000000000D, AA000000000000000000000E); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		AA000000000000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = VELORA;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.video";
+				INFOPLIST_KEY_NSCameraUsageDescription = "VELORA uses the camera when you choose Record Video.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "VELORA uses the microphone to record voiceovers and video sound.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "VELORA saves your exported videos to Photos when you choose Save Video.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "VELORA transcribes your timeline on this device to create captions.";
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations[sdk=iphoneos*]" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations[sdk=iphonesimulator*]" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.velora.editor;
+				PRODUCT_NAME = Velora;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA000000000000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = VELORA;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.video";
+				INFOPLIST_KEY_NSCameraUsageDescription = "VELORA uses the camera when you choose Record Video.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "VELORA uses the microphone to record voiceovers and video sound.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "VELORA saves your exported videos to Photos when you choose Save Video.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "VELORA transcribes your timeline on this device to create captions.";
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations[sdk=iphoneos*]" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations[sdk=iphonesimulator*]" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.velora.editor;
+				PRODUCT_NAME = Velora;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BB0000000000000000000001 /* VeloraUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VeloraUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000000000000000000002 /* UITests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = UITests; sourceTree = "<group>"; };
+		BB0000000000000000000003 = {isa = PBXContainerItemProxy; containerPortal = AA000000000000000000000F; proxyType = 1; remoteGlobalIDString = AA000000000000000000000B; remoteInfo = Velora; };
+		BB0000000000000000000004 = {isa = PBXTargetDependency; target = AA000000000000000000000B; targetProxy = BB0000000000000000000003; };
+		BB0000000000000000000005 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		BB0000000000000000000006 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB0000000000000000000007;
+			buildPhases = (BB0000000000000000000005);
+			buildRules = ();
+			dependencies = (BB0000000000000000000004);
+			fileSystemSynchronizedGroups = (BB0000000000000000000002);
+			name = VeloraUITests;
+			productName = VeloraUITests;
+			productReference = BB0000000000000000000001;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		BB0000000000000000000007 = {isa = XCConfigurationList; buildConfigurations = (BB0000000000000000000008, BB0000000000000000000009); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		BB0000000000000000000008 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_IDENTITY = "-"; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = app.velora.editor.uitests; PRODUCT_NAME = VeloraUITests; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_TARGET_NAME = Velora; }; name = Debug; };
+		BB0000000000000000000009 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_IDENTITY = "-"; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = app.velora.editor.uitests; PRODUCT_NAME = VeloraUITests; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; TEST_TARGET_NAME = Velora; }; name = Release; };
+		AA000000000000000000000F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 2700; LastUpgradeCheck = 2700; };
+			buildConfigurationList = AA0000000000000000000010;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = AA0000000000000000000003;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (AA0000000000000000000007);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AA0000000000000000000004;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (AA000000000000000000000B, BB0000000000000000000006);
+		};
+		AA0000000000000000000010 = {isa = XCConfigurationList; buildConfigurations = (AA0000000000000000000011, AA0000000000000000000012); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		AA0000000000000000000011 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000012 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+	};
+	rootObject = AA000000000000000000000F /* Project object */;
+}
