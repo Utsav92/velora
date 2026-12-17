@@ -1,8 +1,8 @@
 # VELORA
 
-[![Watch the VELORA launch video](media/launch-poster.jpg)](media/VELORA_Launch_Video.mp4)
+[![Watch the VELORA product launch video](media/product-launch-poster.jpg)](media/VELORA_Product_Launch.mp4)
 
-**[Watch the launch video (2:25)](media/VELORA_Launch_Video.mp4)**
+**[Watch the product launch video on iPhone (2:54)](media/VELORA_Product_Launch.mp4)** · [Launch video only (2:25)](media/VELORA_Launch_Video.mp4)
 
 Multitrack video editor for macOS, iPadOS and iOS 26+. Swift 6, SwiftUI, AVFoundation, Metal. No third-party dependencies.
 
